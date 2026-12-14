@@ -1,4 +1,4 @@
-FROM python:3.15.0b4-slim
+FROM python:3.15.3-slim
 
 ENV RUNNER="runner"
 ENV WORKDIR="/workdir/"
